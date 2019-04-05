@@ -18,6 +18,8 @@ props (свойства) -данные, которые передаются до
 
 Promise (обещание) - объект, к которому можно обратиться за результатом, вычисление которого может быть ещё не завершено
 
+![](https://lh3.googleusercontent.com/Hh3xzJdFBAkvK0qx45SAQfLDbQEjMg1efrzS-9IZpkz6qR7JCHznghUbvl9hMZV-JMZT2ChQDzpJ7Ac0y8tpsNjwLrFK3leE6cxOAniqnUElUJTuw0bYCky2-q5M6J4zrcsN6SFw)
+
 ### 3. КОМПОНЕНТ И ЕГО ЖИЗНЕННЫЙ ЦИКЛ КОМПОНЕНТА
 
 https://ru.react.js.org/docs/react-component.html
